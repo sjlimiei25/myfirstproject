@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-o)z1846pac%g0bwq*9*t9%k+pu=ia49m%i#_h-zg(yw(#n&@28
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['sjlimiei25.pythonanywhere.com']
 
 
 # Application definition
@@ -145,3 +145,4 @@ STATIC_URL = 'static/'
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
